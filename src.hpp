@@ -3,6 +3,7 @@
 #include <cstdio>
 #include <cstring>
 #include <cmath>
+#include <string>
 
 class BaseJudger {
 public:
@@ -150,4 +151,3 @@ private:
         return static_cast<long>((100ull * (zero_bound - x)) / denom);
     }
 };
-
